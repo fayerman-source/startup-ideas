@@ -8,6 +8,14 @@ Discussions posted in October 2026. Published as the November 2026 edition.
 
 ### [Scan an idea against your own background at 1mil.app](https://1mil.app/app?utm_source=github&utm_medium=referral&utm_campaign=seed-repo)
 
+<a href="https://www.star-history.com/#fayerman-source/startup-ideas&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=fayerman-source/startup-ideas&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=fayerman-source/startup-ideas&type=Date" />
+   <img alt="Star history chart for fayerman-source/startup-ideas" src="https://api.star-history.com/svg?repos=fayerman-source/startup-ideas&type=Date" />
+ </picture>
+</a>
+
 </div>
 
 ---
@@ -1257,16 +1265,6 @@ Raw edition data: [data/ideas-2026-11.json](https://github.com/fayerman-source/s
 - [August 2026](https://github.com/fayerman-source/startup-ideas/blob/main/editions/2026-08.md)
 - [June 2026](https://github.com/fayerman-source/startup-ideas/blob/main/editions/2026-06.md)
 - [May 2026](https://github.com/fayerman-source/startup-ideas/blob/main/editions/2026-05.md)
-
-## Star history
-
-<a href="https://www.star-history.com/#fayerman-source/startup-ideas&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=fayerman-source/startup-ideas&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=fayerman-source/startup-ideas&type=Date" />
-   <img alt="Star history chart for fayerman-source/startup-ideas" src="https://api.star-history.com/svg?repos=fayerman-source/startup-ideas&type=Date" />
- </picture>
-</a>
 
 ## License
 
